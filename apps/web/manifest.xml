@@ -18,7 +18,7 @@
   <IconUrl DefaultValue="https://mailaider2o.flowedge.de/logo64.png"/>
   <HighResolutionIconUrl DefaultValue="https://mailaider2o.flowedge.de/logo128.png"/>
   
-  <SupportUrl DefaultValue="https://flowedge.de/support"/>
+  <SupportUrl DefaultValue="https://flowedge.de"/>
 
   <AppDomains>
     <AppDomain>https://web-d99jpb6nv-khaled-ayubs-projects.vercel.app</AppDomain>
