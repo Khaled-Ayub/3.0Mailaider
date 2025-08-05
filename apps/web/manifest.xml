@@ -11,8 +11,8 @@
   <Version>1.0.0.0</Version>
   <ProviderName>FlowEdge Solutions</ProviderName>
   <DefaultLocale>de-DE</DefaultLocale>
-  <DisplayName DefaultValue="MailAider AI - LOCAL DEV"/>
-  <Description DefaultValue="Lokale Entwicklungsumgebung"/>
+  <DisplayName DefaultValue="MailAider AI - PRODUCTION"/>
+  <Description DefaultValue="Ein intelligenter Assistent für das Verfassen und Beantworten von E-Mails"/>
   
   <!-- Icons von Produktionsdomain -->
   <IconUrl DefaultValue="https://mailaider2o.flowedge.de/logo64.png"/>
@@ -21,7 +21,7 @@
   <SupportUrl DefaultValue="https://flowedge.de/support"/>
 
   <AppDomains>
-    <AppDomain>https://localhost:3000</AppDomain>
+    <AppDomain>https://web-d99jpb6nv-khaled-ayubs-projects.vercel.app</AppDomain>
   </AppDomains>
   <Hosts>
     <Host Name="Mailbox"/>
@@ -36,7 +36,7 @@
   <FormSettings>
     <Form xsi:type="ItemRead">
       <DesktopSettings>
-        <SourceLocation DefaultValue="https://localhost:3000"/>
+        <SourceLocation DefaultValue="https://web-d99jpb6nv-khaled-ayubs-projects.vercel.app"/>
         <RequestedHeight>450</RequestedHeight>
       </DesktopSettings>
     </Form>
@@ -126,17 +126,17 @@
           <bt:Image id="Icon.80x80" DefaultValue="https://mailaider2o.flowedge.de/logo80.png"/>
         </bt:Images>
         <bt:Urls>
-          <!-- App-Funktionalität lokal -->
-          <bt:Url id="Commands.Url" DefaultValue="https://localhost:3000"/>
-          <bt:Url id="Taskpane.Url" DefaultValue="https://localhost:3000"/>
+          <!-- App-Funktionalität auf Vercel -->
+          <bt:Url id="Commands.Url" DefaultValue="https://web-d99jpb6nv-khaled-ayubs-projects.vercel.app"/>
+          <bt:Url id="Taskpane.Url" DefaultValue="https://web-d99jpb6nv-khaled-ayubs-projects.vercel.app"/>
         </bt:Urls>
         <bt:ShortStrings>
-          <bt:String id="GroupLabel" DefaultValue="MailAider DEV"/>
+          <bt:String id="GroupLabel" DefaultValue="MailAider AI"/>
           <bt:String id="TaskpaneButton.Label" DefaultValue="Assistent öffnen"/>
-          <bt:String id="TaskpaneButton.Title" DefaultValue="MailAider DEV"/>
+          <bt:String id="TaskpaneButton.Title" DefaultValue="MailAider AI"/>
         </bt:ShortStrings>
         <bt:LongStrings>
-          <bt:String id="TaskpaneButton.Tooltip" DefaultValue="Lokale Entwicklungsumgebung"/>
+          <bt:String id="TaskpaneButton.Tooltip" DefaultValue="KI-Assistent für E-Mail-Generierung"/>
         </bt:LongStrings>
       </Resources>
     </VersionOverrides>
